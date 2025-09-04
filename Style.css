@@ -224,7 +224,7 @@ del area de Estudios realizados y experiencia laboral*/
 /*Sección para cambiar el color del botón de enviar mensaje y el color de la letra */
 .submit-button {
     background-color: #8B8BAE;
-    color: white;
+    color: #C5FFFD;
     border: none;
     padding: 1rem;
     border-radius: 5px;
@@ -278,3 +278,4 @@ del area de Estudios realizados y experiencia laboral*/
     }
 
 }
+
